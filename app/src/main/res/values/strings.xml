@@ -12,6 +12,8 @@
     <string name="timer_need_permission">Grant both permissions to use the timer.</string>
     <string name="btn_25">25 min</string>
     <string name="btn_50">50 min</string>
+    <string name="btn_25_short">25</string>
+    <string name="btn_50_short">50</string>
     <string name="cancel_timer">Cancel timer</string>
     <string name="grant_admin">Allow screen off</string>
     <string name="remove_admin">Remove screen-off permission</string>
