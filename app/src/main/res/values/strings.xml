@@ -27,6 +27,6 @@
     <string name="widget_title">Screen timeout</string>
     <string name="widget_on">STAYS ON</string>
     <string name="widget_off">NORMAL</string>
-    <string name="widget_setup">TAP TO SET UP</string>
+    <string name="widget_setup">SET UP</string>
     <string name="widget_no_timer">No timer</string>
 </resources>
