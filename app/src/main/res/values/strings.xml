@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Screen Timeout Toggle</string>
+    <string name="keep_awake_label">Keep screen on</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="status_on">Screen timeout is OFF. The screen will stay on.</string>
+    <string name="status_off">Screen timeout is normal.</string>
+    <string name="status_need_permission">Permission needed to change system settings.</string>
+
+    <string name="sleep_timer_title">Sleep timer</string>
+    <string name="timer_idle">Pick a time. The screen turns off when it ends.</string>
+    <string name="timer_running">Screen turns off in:</string>
+    <string name="timer_need_permission">Grant both permissions to use the timer.</string>
+    <string name="btn_25">25 min</string>
+    <string name="btn_50">50 min</string>
+    <string name="cancel_timer">Cancel timer</string>
+    <string name="grant_admin">Allow screen off</string>
+    <string name="remove_admin">Remove screen-off permission</string>
+    <string name="admin_explanation">This lets the app turn the screen off when the sleep timer ends. It cannot access any other data.</string>
+
+    <string name="notif_channel">Sleep timer</string>
+    <string name="notif_title">Sleep Timer</string>
+    <string name="notif_text">Screen turns off at %1$s</string>
+    <string name="notif_stop">Stop</string>
+
+    <string name="widget_title">Screen timeout</string>
+    <string name="widget_on">STAYS ON</string>
+    <string name="widget_off">NORMAL</string>
+    <string name="widget_setup">TAP TO SET UP</string>
+    <string name="widget_no_timer">No timer</string>
+</resources>
